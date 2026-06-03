@@ -192,4 +192,4 @@ The target file uses compressed Dedup chunks, but XPRESS decompression is unavai
 
 ## License
 
-No license has been specified for this release.
+This project is released under the MIT License. See [LICENSE](LICENSE).
